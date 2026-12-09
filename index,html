@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Sr. Bulldog Barbearia | Colina de Laranjeiras, Serra – ES</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Barbearia nota 4,9 no Google em Colina de Laranjeiras, Serra – ES. Corte, barba e combo. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#0b0b0b">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarberShop","name":"Sr. Bulldog Barbearia","telephone":"+5527988551617","address":{"@type":"PostalAddress","streetAddress":"Av. Brazuna, s/n, Loja 03","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"openingHours":["Mo-Fr 09:00-20:00","Sa 09:00-17:00"]}</script>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">SR. BULLDOG</a>
+<nav><a class="on" href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="agendar.html">Agendar</a><a href="contato.html">Horários e local</a><a class="btn" data-wa href="#" target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
+<main>
+<div class="wrap hero">
+<div class="eyebrow">Nota 4,9 no Google · 122 avaliações</div>
+<h1>A barbearia mais bem avaliada de Colina de Laranjeiras</h1>
+<p>Corte e barba com atendimento de quem ama o que faz, em um ambiente limpo e organizado.</p>
+<div class="cta"><a class="btn" data-wa href="#" target="_blank" rel="noopener">Agendar meu horário no WhatsApp</a><a class="btn ghost" data-tel href="#">Ligar agora</a></div>
+<div class="status"><span class="dot" id="dot"></span><span id="status">Confira nossos horários</span></div>
+</div>
+<section><div class="wrap"><h2>Por que o Sr. Bulldog</h2><div class="grid">
+<div class="card"><h3>Nota 4,9</h3><p>Clientes da região avaliam a barbearia com nota máxima no Google.</p></div>
+<div class="card"><h3>Ambiente limpo</h3><p>Espaço organizado para você relaxar enquanto cuida do visual.</p></div>
+<div class="card"><h3>Agendamento fácil</h3><p>Peça seu horário pelo WhatsApp em poucos toques, sem fila.</p></div>
+</div><div class="cta" style="margin-top:28px"><a class="btn ghost" href="servicos.html">Ver serviços</a><a class="btn ghost" href="contato.html">Horários e local</a></div></div></section>
+<section class="band"><h2>Garanta seu horário, sem fila</h2><a class="btn" data-wa href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a></section>
+</main>
+<a class="btn fab" data-wa href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+<footer>© 2026 Sr. Bulldog Barbearia · Av. Brazuna, s/n, Loja 03 · Colina de Laranjeiras, Serra – ES</footer>
+<script src="site.js"></script>
+</body>
+</html>
