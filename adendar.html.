@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Agendar | Sr. Bulldog Barbearia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Peça seu horário na Sr. Bulldog Barbearia pelo WhatsApp.">
+<meta name="theme-color" content="#0b0b0b">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">SR. BULLDOG</a>
+<nav><a href="index.html">Início</a><a href="servicos.html">Serviços</a><a class="on" href="agendar.html">Agendar</a><a href="contato.html">Horários e local</a><a class="btn" data-wa href="#" target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
+<main>
+<div class="wrap page"><h1>Agende seu horário</h1><p class="lead">Preencha e abrimos o WhatsApp com a mensagem pronta. Se preferir, é só ligar para a barbearia.</p>
+<div class="book">
+<div><label for="nome">Seu nome</label><input id="nome" type="text" autocomplete="name"></div>
+<div><label for="servico">Serviço</label><select id="servico"><option>Corte</option><option>Barba</option><option>Corte + Barba</option></select></div>
+<div><label for="dia">Dia</label><input id="dia" type="date"></div>
+<div><label for="hora">Horário</label><input id="hora" type="time" min="09:00" max="19:30"></div>
+<div><button class="btn" id="enviar" type="button">Pedir no WhatsApp</button></div>
+<div><a class="btn ghost" data-tel href="#">Prefiro ligar</a></div>
+</div><div class="cta" id="outros" style="margin-top:20px"></div></div>
+
+</main>
+<a class="btn fab" data-wa href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+<footer>© 2026 Sr. Bulldog Barbearia · Av. Brazuna, s/n, Loja 03 · Colina de Laranjeiras, Serra – ES</footer>
+<script src="site.js"></script>
+</body>
+</html>
